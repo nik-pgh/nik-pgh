@@ -8,18 +8,19 @@ Model behavior designer and engineer specializing in real-time, voice, and creat
 > I build tools that help people think, remember, and create with AI, not hand their thinking over to it.
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![vLLM](https://img.shields.io/badge/-vLLM-30A2FF?style=flat-square&logo=vllm&logoColor=white)
+![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=claude&logoColor=white)\
+![LiveKit](https://img.shields.io/badge/-LiveKit-1F1F1F?style=flat-square&logo=livekit&logoColor=white)
+![Pipecat](https://img.shields.io/badge/-Pipecat-4B5563?style=flat-square&logoColor=white)
+![WebRTC](https://img.shields.io/badge/-WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
+![OpenAI Realtime](https://img.shields.io/badge/-OpenAI%20Realtime-412991?style=flat-square&logoColor=white)\
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=dotnet&logoColor=white)
-![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Swift](https://img.shields.io/badge/-Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
 ![Unity](https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![Unreal](https://img.shields.io/badge/-Unreal-313131?style=flat-square&logo=unrealengine&logoColor=white)
-![Rhino](https://img.shields.io/badge/-Rhino-801010?style=flat-square&logo=rhinoceros&logoColor=white)
-![Grasshopper](https://img.shields.io/badge/-Grasshopper-4CAF50?style=flat-square&logo=grasshopper&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/-AutoCAD-E51050?style=flat-square&logo=autocad&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=dotnet&logoColor=white)
 
 ## GitHub Activity
 
