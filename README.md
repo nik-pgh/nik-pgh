@@ -1,7 +1,9 @@
 ## Hi there I'm Nik 👋
 
-📍 **San Francisco, USA**\
-🇰🇷 **Thinker and Builder**\
+📍 **San Francisco Bay Area, USA**\
+🇰🇷 **Model Behavior Designer & Engineer**
+
+Model behavior designer and engineer specializing in real-time, voice, and creative AI. Hands-on with turn-taking and barge-in modeling, low-latency inference (vLLM, <100ms), LLM-as-judge self-correction loops, and multimodal evals for image and sound agents.
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Claude](https://img.shields.io/badge/-Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
