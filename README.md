@@ -5,6 +5,8 @@
 
 Model behavior designer and engineer specializing in real-time, voice, and creative AI. Hands-on with turn-taking and barge-in modeling, low-latency inference (vLLM, <100ms), LLM-as-judge self-correction loops, and multimodal evals for image and sound agents.
 
+> I build tools that help people think, remember, and create with AI, not hand their thinking over to it.
+
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Claude](https://img.shields.io/badge/-Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -18,8 +20,6 @@ Model behavior designer and engineer specializing in real-time, voice, and creat
 ![Grasshopper](https://img.shields.io/badge/-Grasshopper-4CAF50?style=flat-square&logo=grasshopper&logoColor=white)
 ![AutoCAD](https://img.shields.io/badge/-AutoCAD-E51050?style=flat-square&logo=autocad&logoColor=white)
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-
-> I’m an idiosyncratic thinker and builder interested in building systematic harnesses for human-AI cognitive collaboration.
 
 ## GitHub Activity
 
