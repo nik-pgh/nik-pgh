@@ -25,6 +25,8 @@
 
 ## Projects
 
+- 🐺 **[Lupo](https://apps.apple.com/us/app/lupo-flashcards/id6836213231)** - Calm spaced repetition app for iPhone: say or type what you want to remember, and Lupo turns it into flashcards and brings each one back right before you'd forget.
+- 🥣 **[Muesli](https://nik-pgh.github.io/muesli/)** - Meeting notepad for the Mac that turns your short notes into a complete note linked to the transcript, with no bot in the call. _In development._
 - ☀️ **[ai-morning-brief](https://github.com/nik-pgh/ai-morning-brief)** - Daily AI news briefing system that turns raw updates into structured insight without overwhelm.
 - 🕺 **[2p_tworld](https://github.com/nik-pgh/2p_tworld)** - Cooperative tile-world experiment, playable in the browser, for shared human-agent interaction.
 - 🫧 **[Boba Bubble Trouble](https://globalgamejam.org/games/2025/boba-bubble-trouble-2)** - Two-player 3D platformer from Pittsburgh Game Jam with squishy boba physics, competitive play, and playful level design.
@@ -42,47 +44,6 @@ _Descriptions below are based only on commits authored by me._
 - 🔠 **[CharInvaders](https://github.com/nik-pgh/charInvaders)** - Built and polished a Unity 2D shooter, with my commits focused on audio fixes, scoreboard work, ending scene flow, best-record bugs, and play-time tracking.
 - 🍁 **[miniMaplestory](https://github.com/nik-pgh/miniMaplestory)** - Built a small Python reimagining of MapleStory with explorable maps, monsters, combat systems, and custom game assets.
 - 👩💻 **[JobScrapper](https://github.com/nik-pgh/pyFlaskJobScrapper_ver2)** - Built a Flask-based job scraping prototype with search pages for remote-job sources, plus CSV outputs for role-specific searches.
-
-## Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-<table width="100%" cellspacing="0" cellpadding="0">
-<tr>
-<td align="left" width="33.33%" valign="top">
-  <a href="https://nik-pgh.github.io/nik-posts/building-nikclaw-watchdog.html"><img src="https://raw.githubusercontent.com/nik-pgh/nik-pgh/main/assets/blog-placeholder.avif" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Building Nikclaw Watchdog"></a><br>
-  <div align="left"><a href="https://nik-pgh.github.io/nik-posts/building-nikclaw-watchdog.html"><strong>Building Nikclaw Watchdog</strong></a><br>
-  <sub>Apr 12, 2026 · 1 min read</sub></div>
-</td>
-<td align="center" width="33.33%" valign="top">
-  <a href="https://nik-pgh.github.io/nik-posts/dealing-with-race-conditions.html"><img src="https://raw.githubusercontent.com/nik-pgh/nik-pgh/main/assets/blog-placeholder.avif" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Dealing With Race Conditions"></a><br>
-  <div align="left"><a href="https://nik-pgh.github.io/nik-posts/dealing-with-race-conditions.html"><strong>Dealing With Race Conditions</strong></a><br>
-  <sub>Mar 29, 2026 · 2 min read</sub></div>
-</td>
-<td align="right" width="33.33%" valign="top">
-  <a href="https://nik-pgh.github.io/nik-posts/domain-problem.html"><img src="https://raw.githubusercontent.com/nik-pgh/nik-pgh/main/assets/blog-placeholder.avif" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Domain Problem"></a><br>
-  <div align="left"><a href="https://nik-pgh.github.io/nik-posts/domain-problem.html"><strong>Domain Problem</strong></a><br>
-  <sub>Mar 15, 2026 · 2 min read</sub></div>
-</td>
-</tr>
-<tr>
-<td align="left" width="33.33%" valign="top">
-  <a href="https://nik-pgh.github.io/nik-posts/time-to-restore.html"><img src="https://raw.githubusercontent.com/nik-pgh/nik-pgh/main/assets/blog-placeholder.avif" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Time To Restore"></a><br>
-  <div align="left"><a href="https://nik-pgh.github.io/nik-posts/time-to-restore.html"><strong>Time To Restore</strong></a><br>
-  <sub>Mar 8, 2026 · 1 min read</sub></div>
-</td>
-<td align="center" width="33.33%" valign="top">
-  <a href="https://nik-pgh.github.io/nik-posts/a-small-win.html"><img src="https://raw.githubusercontent.com/nik-pgh/nik-pgh/main/assets/blog-placeholder.avif" width="94%" style="width:94%;height:140px;object-fit:cover" alt="A Small Win"></a><br>
-  <div align="left"><a href="https://nik-pgh.github.io/nik-posts/a-small-win.html"><strong>A Small Win</strong></a><br>
-  <sub>Mar 1, 2026 · 1 min read</sub></div>
-</td>
-<td align="right" width="33.33%" valign="top">
-  <a href="https://nik-pgh.github.io/nik-posts/kid-life-is-just-a-journey.html"><img src="https://raw.githubusercontent.com/nik-pgh/nik-pgh/main/assets/blog-placeholder.avif" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Kid Life Is Just A Journey"></a><br>
-  <div align="left"><a href="https://nik-pgh.github.io/nik-posts/kid-life-is-just-a-journey.html"><strong>Kid Life Is Just A Journey</strong></a><br>
-  <sub>Feb 22, 2026 · 1 min read</sub></div>
-</td>
-</tr>
-</table>
-<!-- BLOG-POST-LIST:END -->
 
 ## Latest YouTube Videos
 

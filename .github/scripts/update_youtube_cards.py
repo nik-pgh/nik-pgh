@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch blog + YouTube content and render full-width two-column cards in README."""
+"""Fetch YouTube videos and render full-width three-column cards in README."""
 
 import re
 import ssl
@@ -7,12 +7,9 @@ import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from html import escape
-from html.parser import HTMLParser
 from pathlib import Path
 
 
-BLOG_URL = "https://nik-pgh.github.io/nik-posts/posts"
-BASE_URL = "https://nik-pgh.github.io"
 PLACEHOLDER_IMG = "https://raw.githubusercontent.com/nik-pgh/nik-pgh/main/assets/blog-placeholder.avif"
 
 YOUTUBE_CHANNEL_ID = "UCXkXJZVNrzh4o8UatfVKb9g"
@@ -20,90 +17,9 @@ YOUTUBE_FEED_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={YOUTUB
 YOUTUBE_THUMB_URL = "https://img.youtube.com/vi/{video_id}/mqdefault.jpg"
 
 README_PATH = Path(__file__).resolve().parents[2] / "README.md"
-BLOG_START_MARKER = "<!-- BLOG-POST-LIST:START -->"
-BLOG_END_MARKER = "<!-- BLOG-POST-LIST:END -->"
 YT_START_MARKER = "<!-- BEGIN YOUTUBE-CARDS -->"
 YT_END_MARKER = "<!-- END YOUTUBE-CARDS -->"
 MAX_ITEMS = 6
-
-
-class BlogPostParser(HTMLParser):
-    """Parse the /posts timeline page to extract post data including thumbnails."""
-
-    def __init__(self):
-        super().__init__()
-        self.posts = []
-        self._current = {}
-        self._in_post = False
-        self._in_thumbnail = False
-        self._in_title_link = False
-        self._in_date = False
-        self._in_read_time = False
-        self._capture = ""
-
-    def handle_starttag(self, tag, attrs):
-        attrs_dict = dict(attrs)
-        classes = attrs_dict.get("class", "")
-
-        if "timeline-post" in classes:
-            self._in_post = True
-            self._current = {}
-
-        if not self._in_post:
-            return
-
-        if "post-thumbnail" in classes:
-            self._in_thumbnail = True
-
-        if self._in_thumbnail and tag == "img":
-            src = attrs_dict.get("src", "")
-            if src:
-                if src.startswith("http"):
-                    self._current["image"] = src
-                else:
-                    self._current["image"] = BASE_URL + src
-
-        if tag == "a" and attrs_dict.get("href", "").endswith(".html"):
-            self._in_title_link = True
-            href = attrs_dict["href"]
-            if not href.startswith("http"):
-                href = BASE_URL + href
-            self._current["url"] = href
-            self._capture = ""
-
-        if tag == "span" and "post-date" in classes:
-            self._in_date = True
-            self._capture = ""
-
-        if tag == "span" and "read-time" in classes:
-            self._in_read_time = True
-            self._capture = ""
-
-    def handle_endtag(self, tag):
-        if self._in_thumbnail and tag == "div":
-            self._in_thumbnail = False
-
-        if self._in_title_link and tag == "a":
-            self._current["title"] = self._capture.strip()
-            self._in_title_link = False
-
-        if self._in_date and tag == "span":
-            raw = self._capture.strip()
-            self._current["date"] = raw.replace("Published: ", "")
-            self._in_date = False
-
-        if self._in_read_time and tag == "span":
-            self._current["read_time"] = self._capture.strip()
-            self._in_read_time = False
-
-        if self._in_post and tag == "article" and "title" in self._current:
-            self.posts.append(self._current)
-            self._current = {}
-            self._in_post = False
-
-    def handle_data(self, data):
-        if self._in_title_link or self._in_date or self._in_read_time:
-            self._capture += data
 
 
 def _urlopen(url):
@@ -129,31 +45,6 @@ def format_date(date_str):
         return date_str
     year, month, day = match.groups()
     return f"{months[int(month) - 1]} {int(day)}, {year}"
-
-
-def fetch_blog_posts():
-    """Fetch blog posts from nik-posts page."""
-    with _urlopen(BLOG_URL) as resp:
-        html = resp.read().decode("utf-8")
-
-    parser = BlogPostParser()
-    parser.feed(html)
-
-    posts = []
-    for post in parser.posts[:MAX_ITEMS]:
-        date = format_date(post.get("date", ""))
-        read_time = post.get("read_time", "")
-        meta_parts = [p for p in [date, read_time] if p]
-        posts.append(
-            {
-                "title": post.get("title", "Untitled"),
-                "url": post.get("url", "#"),
-                "image": post.get("image", PLACEHOLDER_IMG),
-                "meta": " · ".join(meta_parts),
-            }
-        )
-
-    return posts
 
 
 def fetch_youtube_videos():
@@ -248,27 +139,23 @@ def replace_section(readme, start_marker, end_marker, body):
     return re.sub(pattern, replacement, readme, flags=re.DOTALL)
 
 
-def update_readme(blog_cards_html, youtube_cards_html):
+def update_readme(youtube_cards_html):
     """Replace content between markers in README."""
     readme = README_PATH.read_text(encoding="utf-8")
 
-    readme = replace_section(readme, BLOG_START_MARKER, BLOG_END_MARKER, blog_cards_html)
     readme = replace_section(readme, YT_START_MARKER, YT_END_MARKER, youtube_cards_html)
 
     README_PATH.write_text(readme, encoding="utf-8")
-    print("README.md updated with blog and YouTube cards.")
+    print("README.md updated with YouTube cards.")
 
 
 def main():
-    posts = fetch_blog_posts()
     videos = fetch_youtube_videos()
 
-    print(f"Found {len(posts)} blog posts.")
     print(f"Found {len(videos)} YouTube videos.")
 
-    blog_cards_html = generate_cards(posts)
     youtube_cards_html = generate_cards(videos)
-    update_readme(blog_cards_html, youtube_cards_html)
+    update_readme(youtube_cards_html)
 
 
 if __name__ == "__main__":

@@ -16,8 +16,8 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Fetch blog and YouTube items, then generate full-width cards
-        run: python .github/scripts/update_blog_cards.py
+      - name: Fetch YouTube videos, then generate full-width cards
+        run: python .github/scripts/update_youtube_cards.py
 
       - name: Commit and push changes
         run: |
