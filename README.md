@@ -54,36 +54,36 @@ _Descriptions below are based only on commits authored by me._
 <table width="100%" cellspacing="0" cellpadding="0">
 <tr>
 <td align="left" width="33.33%" valign="top">
-  <a href="https://www.youtube.com/watch?v=H_fqRtejaJ0"><img src="https://img.youtube.com/vi/H_fqRtejaJ0/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Material Ninja 🥷🏼 Fruit Ninja with materiality"></a><br>
-  <div align="left"><a href="https://www.youtube.com/watch?v=H_fqRtejaJ0"><strong>Material Ninja 🥷🏼 Fruit Ninja with materiality</strong></a><br>
-  <sub>May 28, 2026</sub></div>
+  <a href="https://www.youtube.com/shorts/DAm6SgTFSjU"><img src="https://img.youtube.com/vi/DAm6SgTFSjU/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Day 39: わたしのです vs わたしのじゃありません + おさきにしつれいします 회화 👋"></a><br>
+  <div align="left"><a href="https://www.youtube.com/shorts/DAm6SgTFSjU"><strong>Day 39: わたしのです vs わたしのじゃありません + おさきにしつれいします 회화 👋</strong></a><br>
+  <sub>Dec 24, 2026</sub></div>
 </td>
 <td align="center" width="33.33%" valign="top">
-  <a href="https://www.youtube.com/watch?v=EScxKemvqdk"><img src="https://img.youtube.com/vi/EScxKemvqdk/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Mole Archy Tutorial Scene"></a><br>
-  <div align="left"><a href="https://www.youtube.com/watch?v=EScxKemvqdk"><strong>Mole Archy Tutorial Scene</strong></a><br>
-  <sub>Jul 4, 2025</sub></div>
+  <a href="https://www.youtube.com/shorts/Hr80JE0VAs0"><img src="https://img.youtube.com/vi/Hr80JE0VAs0/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Day 38: 兄が一人・子どもが三人います + かさ・だれ・あのひと 복습 ☂️"></a><br>
+  <div align="left"><a href="https://www.youtube.com/shorts/Hr80JE0VAs0"><strong>Day 38: 兄が一人・子どもが三人います + かさ・だれ・あのひと 복습 ☂️</strong></a><br>
+  <sub>Dec 23, 2026</sub></div>
 </td>
 <td align="right" width="33.33%" valign="top">
-  <a href="https://www.youtube.com/shorts/1NW0TAQLL8c"><img src="https://img.youtube.com/vi/1NW0TAQLL8c/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="HRI Research - Cham Cham Cham with Misty Facial Expressions"></a><br>
-  <div align="left"><a href="https://www.youtube.com/shorts/1NW0TAQLL8c"><strong>HRI Research - Cham Cham Cham with Misty Facial Expressions</strong></a><br>
-  <sub>Apr 11, 2025</sub></div>
+  <a href="https://www.youtube.com/shorts/HpchNZ7bWDk"><img src="https://img.youtube.com/vi/HpchNZ7bWDk/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Day 37: 犬が一匹・姉が二人います + 予定/会議があります 🐶"></a><br>
+  <div align="left"><a href="https://www.youtube.com/shorts/HpchNZ7bWDk"><strong>Day 37: 犬が一匹・姉が二人います + 予定/会議があります 🐶</strong></a><br>
+  <sub>Dec 22, 2026</sub></div>
 </td>
 </tr>
 <tr>
 <td align="left" width="33.33%" valign="top">
-  <a href="https://www.youtube.com/shorts/3ajsBvkAI3I"><img src="https://img.youtube.com/vi/3ajsBvkAI3I/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="HRI Research - Cham Cham Cham with Misty Body Movement"></a><br>
-  <div align="left"><a href="https://www.youtube.com/shorts/3ajsBvkAI3I"><strong>HRI Research - Cham Cham Cham with Misty Body Movement</strong></a><br>
-  <sub>Apr 11, 2025</sub></div>
+  <a href="https://www.youtube.com/shorts/-VC_n2Y70Pk"><img src="https://img.youtube.com/vi/-VC_n2Y70Pk/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Day 35: 猫が二匹います・子どもが三人います + 새 단어 かばん・めがね・だれ 🐈"></a><br>
+  <div align="left"><a href="https://www.youtube.com/shorts/-VC_n2Y70Pk"><strong>Day 35: 猫が二匹います・子どもが三人います + 새 단어 かばん・めがね・だれ 🐈</strong></a><br>
+  <sub>Dec 20, 2026</sub></div>
 </td>
 <td align="center" width="33.33%" valign="top">
-  <a href="https://www.youtube.com/watch?v=8yxIVUvqRyc"><img src="https://img.youtube.com/vi/8yxIVUvqRyc/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="A Walk with Shooting Star Game Teaser"></a><br>
-  <div align="left"><a href="https://www.youtube.com/watch?v=8yxIVUvqRyc"><strong>A Walk with Shooting Star Game Teaser</strong></a><br>
-  <sub>Mar 21, 2025</sub></div>
+  <a href="https://www.youtube.com/shorts/CWLDStMvMwE"><img src="https://img.youtube.com/vi/CWLDStMvMwE/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Day 36: だれの？ 〜のじゃない 소유 표현 (かさ・かばん・めがね) 👓"></a><br>
+  <div align="left"><a href="https://www.youtube.com/shorts/CWLDStMvMwE"><strong>Day 36: だれの？ 〜のじゃない 소유 표현 (かさ・かばん・めがね) 👓</strong></a><br>
+  <sub>Dec 20, 2026</sub></div>
 </td>
 <td align="right" width="33.33%" valign="top">
-  <a href="https://www.youtube.com/shorts/0-XYJEpSUyo"><img src="https://img.youtube.com/vi/0-XYJEpSUyo/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Misty playing Cham Cham Cham full loop"></a><br>
-  <div align="left"><a href="https://www.youtube.com/shorts/0-XYJEpSUyo"><strong>Misty playing Cham Cham Cham full loop</strong></a><br>
-  <sub>Mar 19, 2025</sub></div>
+  <a href="https://www.youtube.com/shorts/nkZbgJf2RTU"><img src="https://img.youtube.com/vi/nkZbgJf2RTU/mqdefault.jpg" width="94%" style="width:94%;height:140px;object-fit:cover" alt="Day 34: います vs あります 문장 + 새 단어 せいと・あのひと・みんな・そう 🃏"></a><br>
+  <div align="left"><a href="https://www.youtube.com/shorts/nkZbgJf2RTU"><strong>Day 34: います vs あります 문장 + 새 단어 せいと・あのひと・みんな・そう 🃏</strong></a><br>
+  <sub>Dec 17, 2026</sub></div>
 </td>
 </tr>
 </table>
